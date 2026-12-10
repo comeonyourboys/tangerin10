@@ -106,6 +106,9 @@ const SIBLINGS = [
   ['https://salaryrank.comeonyourboyz.app', '내 연봉 순위', 'Salary Rank'],
   ['https://giftwheel.comeonyourboyz.app', '선물 룰렛', 'Gift Wheel'],
   ['https://mykoreanname.comeonyourboyz.app', 'My Korean Name', 'My Korean Name'],
+  ['https://lostfound.comeonyourboyz.app', '분실물 찾아줘', 'Korea Lost & Found Search'],
+  ['https://sauna.comeonyourboyz.app', '온라인 찜질방', 'Online Korean Sauna'],
+  ['https://comeonyourboyz.app', 'comeonyourboyz 홈', 'comeonyourboyz Home'],
   [null, 'Tangerine 10', 'Tangerine 10'],
 ];
 // 머리글: 로고 · 메뉴 다섯 개(게임 방법~소개) · 언어 전환. path 와 같은 메뉴는 aria-current.
